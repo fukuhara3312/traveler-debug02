@@ -1,10 +1,13 @@
 class CommentsController < ApplicationController
     def create
-        post = Post.find(params[:post_id])
+        @post = Post.find(params[:post_id])
         @comment = current_user.comments.new(comment_params)
+        @comment.post_id = @post.id #不足していたので追記
         if @comment.save
-            redirect_to post_path(@post)
+             # 成功時 → 投稿詳細ページにリダイレクト
+            redirect_to post_path(@post) #
         else
+             # 失敗時 → show.html.erb を再表示
             @post = Post.find(params[:post_id])
             @comments = @post.comments.page(params[:page]).per(7).reverse_order
             render 'posts/show', status: :unprocessable_entity

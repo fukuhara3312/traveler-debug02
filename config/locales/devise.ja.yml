@@ -10,6 +10,5 @@ ja:
               blank: "Eメールを入力してください。"
             password:
               blank: "パスワードを入力してください。"
-              confirmation: "確認用パスワードを入力してください。"
             name:
               blank: "名前を入力してください。"

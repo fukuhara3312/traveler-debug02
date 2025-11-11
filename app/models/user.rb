@@ -16,7 +16,7 @@ class User < ApplicationRecord
 
   attachment :profile_image
 
-  validates :name, presence: true
+  # validates :name, presence: true削除
   validates :password, confirmation: true
 
   # ユーザーをフォローする

@@ -9,7 +9,7 @@ Rails.application.routes.draw do
   end
   
   resources :posts do
-    resources :comments, only:[:create, :destroy]
+    resources :comments, only:[:create, :destroy] #destroyを削除
     resource :favorites, only:[:create, :destroy]
     collection do
       get 'confirm'

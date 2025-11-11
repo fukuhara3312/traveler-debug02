@@ -1,0 +1,8 @@
+ja:
+  activerecord:
+    errors:
+      models:
+        comment:
+          attributes:
+            comment:
+              blank: "コメントを入力してください。"
